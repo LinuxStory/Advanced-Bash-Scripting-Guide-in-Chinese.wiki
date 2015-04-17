@@ -105,14 +105,14 @@ dev为分支名，你可以自己命名，我这里命名为samita，enter之后
 先在回到终端查看，是否有所提示，命令行：
     git status
  
-它告诉我们，新加了一个文件`06_Exit and Exit Status`
+它告诉我们，新加了一个文件`06_exit_and_exit_status`
 
 回到我们ABS文件夹，找到readme文件 打开，在翻译进度，自己翻译的位置添加自己Github账号，并保存
  
 操作之后在终端使用命令依然能看到有更新信息。
 
 这两项完成之后，我们开始提交
-提交需要进入`06_Exit and Exit Status`所在文件夹，所以我们使用`cd` 进入相应文件夹，一步一步来为 `cd source` 从ABS大文件夹进入source文件夹；接着 `cd part2` 从source进入part2
+提交需要进入`06_exit_and_exit_status`所在文件夹，所以我们使用`cd` 进入相应文件夹，一步一步来为 `cd source` 从ABS大文件夹进入source文件夹；接着 `cd part2` 从source进入part2
  
 现在开始提交：
 
@@ -122,7 +122,7 @@ dev为分支名，你可以自己命名，我这里命名为samita，enter之后
 我们同样可以使用tab自动补全。
 
 我这里为 
-    git add 06_Exit and Exit Status.md
+    git add 06_exit_and_exit_status.md
  
 好像这里也是没有任何回馈就是操作正确的意思,接着，我们写提交信息 
 
