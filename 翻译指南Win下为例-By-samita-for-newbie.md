@@ -7,7 +7,9 @@ LinuxStory/Advanced-Bash-Scripting-Guide-in-Chinese（以下简称ABS）是LS（
  
 ### 第二步：fork项目
 
-进入我们的站点https://github.com/LinuxStory/Advanced-Bash-Scripting-Guide-in-Chinese ![](http://www.linuxstory.org/wp-content/uploads/2015/04/abs1.png)
+进入我们的站点https://github.com/LinuxStory/Advanced-Bash-Scripting-Guide-in-Chinese 
+
+![](http://www.linuxstory.org/wp-content/uploads/2015/04/abs1.png)
  
 点击右上方的fork按钮（三个button的最后一个button），弹出界面，选择你自己的头像，这样项目就fork到你的名下啦，我们返回个人网页就会看到两个ABS项目，左边的的就是你自己的啦~![](http://www.linuxstory.org/wp-content/uploads/2015/04/abs2.png)
  
