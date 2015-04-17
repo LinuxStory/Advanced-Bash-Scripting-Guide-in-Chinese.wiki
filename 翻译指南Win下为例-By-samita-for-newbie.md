@@ -14,7 +14,9 @@ LinuxStory/Advanced-Bash-Scripting-Guide-in-Chinese（以下简称ABS）是LS（
 点击右上方的fork按钮（三个button的最后一个button），弹出界面，选择你自己的头像，这样项目就fork到你的名下啦，我们返回个人网页就会看到两个ABS项目，左边的的就是你自己的啦~![](http://www.linuxstory.org/wp-content/uploads/2015/04/abs2.png)
  
 点击红色框的ABS，进入你的ABS项目页面。请检查地址为：
-https://github.com/`samita2030`/Advanced-Bash-Scripting-Guide-in-Chinese（`samita2030`处为你的用户名）![](http://www.linuxstory.org/wp-content/uploads/2015/04/abs3.png)页面请停留在此，后面需用到。
+https://github.com/`samita2030`/Advanced-Bash-Scripting-Guide-in-Chinese（`samita2030`处为你的用户名）
+
+![](http://www.linuxstory.org/wp-content/uploads/2015/04/abs3.png)页面请停留在此，后面需用到。
 
 ### 第三步：clone项目到本地
 
